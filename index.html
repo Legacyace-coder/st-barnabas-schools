@@ -30,20 +30,14 @@
 :root{--ink:#24170f;--cream:#fff8e9;--honey:#f0d18a;--terracotta:#b8754b}
 .hero-frame{isolation:isolate}
 .hero-frame .arch{z-index:1;opacity:.72;transform:translateY(-8%)}
-.student-scene{position:absolute;z-index:3;inset:auto 5% 8%;height:58%;display:flex;align-items:flex-end;justify-content:center;gap:0;pointer-events:none}
-.student-scene svg{height:100%;width:auto;overflow:visible;filter:drop-shadow(0 18px 14px #120b0780);animation:studentFloat 5.8s ease-in-out infinite}
-.student-scene svg:nth-child(2){height:86%;margin-left:-4%;animation-delay:-2.2s}
-@keyframes studentFloat{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+50%{transform:translateY(-10px) rotate(1deg)}}
 .doodle{position:absolute;z-index:4;color:var(--honey);font-size:clamp(22px,3vw,38px);font-weight:700;text-shadow:0 0 20px #f1d58e55;animation:doodleDrift 7s ease-in-out infinite}
 .doodle.d1{left:9%;top:20%;transform:rotate(-13deg)}.doodle.d2{right:8%;top:27%;animation-delay:-2s}.doodle.d3{right:13%;bottom:21%;font-size:24px;animation-delay:-4s}
 @keyframes doodleDrift{0%,100%{translate:0 0;rotate:-4deg}50%{translate:0 -12px;rotate:7deg}}
 .hero h1 .letter-pop{display:inline-block;color:var(--honey);text-shadow:0 5px 0 #8e693c44;transform:rotate(-3deg)}
 .hero h1 .letter-pop:nth-child(2){transform:rotate(2deg)}
 .chapter-media{isolation:isolate}
-.chapter-media .chapter-characters{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:0;z-index:2}
-.chapter-characters svg{height:78%;width:auto;filter:drop-shadow(0 12px 9px #46321d33);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
-.chapter:hover .chapter-characters svg:first-child{transform:translateY(-8px) rotate(-4deg)}
-.chapter:hover .chapter-characters svg:last-child{transform:translateY(-12px) rotate(4deg)}
+
 .chapter-media .mini-arch{position:absolute;left:29%;top:10%;height:75%;width:42%;opacity:.35;z-index:0}
 .chapter-media span{z-index:3;background:#f5efe4c9;padding:7px 9px}
 .life-tile{position:relative;overflow:hidden}
@@ -52,13 +46,12 @@
 .story-art{overflow:hidden;background:radial-gradient(ellipse at 50% 80%,#9a7040 0%,transparent 54%)}
 .story-art:after{content:"✦  •  ✧";position:absolute;top:14%;right:12%;font-size:26px;color:var(--honey);letter-spacing:.4em;animation:doodleDrift 8s ease-in-out infinite}
 .story-art .arch{z-index:1}
-.story-art .story-kids{position:absolute;z-index:2;bottom:0;height:58%;display:flex;align-items:flex-end;gap:-10px}
-.story-art .story-kids svg{height:100%;width:auto;filter:drop-shadow(0 12px 10px #160e0a66)}
+
 .chapter-copy h3{display:inline-block;position:relative}
 .chapter-copy h3:after{content:"";position:absolute;left:0;bottom:-7px;width:42%;height:3px;background:var(--gold);border-radius:9px;transform:rotate(-2deg)}
 .admissions-inner:after{content:"✦";position:absolute;right:30%;top:12%;font-size:28px;color:#f0d18a77;animation:doodleDrift 6s infinite}
-@media(max-width:650px){.student-scene{height:53%;bottom:9%}.doodle.d1{left:5%;top:17%}.doodle.d2{right:4%;top:22%}.doodle.d3{right:7%;bottom:19%}.story-art .story-kids{height:53%}.admissions-inner:after{right:8%;top:7%}}
-@media(prefers-reduced-motion:reduce){.student-scene svg,.doodle,.story-art:after{animation:none!important}}
+@media(max-width:650px){.doodle.d1{left:5%;top:17%}.doodle.d2{right:4%;top:22%}.doodle.d3{right:7%;bottom:19%}.story-art .story-kids{height:53%}.admissions-inner:after{right:8%;top:7%}}
+@media(prefers-reduced-motion:reduce){.doodle,.story-art:after{animation:none!important}}
 
 
 /* Playful illustrated typography, navigation and controls */
@@ -116,12 +109,25 @@ body{font-family:'Nunito',var(--sans);font-weight:600}
 }
 @media(prefers-reduced-motion:reduce){.navlinks a,.nav-action,.gold-link{transition:none}}
 
+
+/* Small illustrated icons replace character artwork */
+.navlinks a:before{display:inline-grid;place-items:center;width:21px;height:21px;margin-right:7px;border-radius:7px 7px 7px 2px;background:#c6a66a24;border:1px solid #c6a66a88;color:#f1d58e;font-size:13px;line-height:1}
+.nav-journey:before{content:"✎"}.nav-story:before{content:"✦"}.nav-life:before{content:"▣"}.nav-admissions:before{content:"➜"}
+.chapter-media:after{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-55%) rotate(-7deg);display:grid;place-items:center;width:76px;height:76px;border:2px solid #987b4d;border-radius:22px 22px 22px 7px;background:#f5efe4dd;color:#76552f;font:700 38px var(--round);box-shadow:5px 6px 0 #987b4d55}
+.chapter:nth-of-type(1) .chapter-media:after{content:"✿"}.chapter:nth-of-type(2) .chapter-media:after{content:"✎"}.chapter:nth-of-type(3) .chapter-media:after{content:"★"}
+.chapter-media .mini-arch{opacity:.28}
+.story-art:after{content:"✦  ♡  ✧";z-index:2;top:14%;right:12%;font-size:clamp(24px,4vw,42px);color:var(--honey);letter-spacing:.3em;text-shadow:0 0 18px #f1d58e66}
+.story-art .arch{z-index:1}
+.slot-mark{font-family:var(--round)}
+.life-tile:after{font-family:var(--round);font-size:62px;color:#987b4d42}
+@media(max-width:650px){.chapter-media:after{width:66px;height:66px;font-size:32px}.navlinks a:before{width:25px;height:25px}}
+
 </style>
 </head>
 <body>
 <nav class="nav" id="nav">
  <a class="identity" href="#home" aria-label="St Barnabas Schools home"><span class="crest-slot" aria-hidden="true">S<span style="font-size:9px;position:absolute;bottom:5px">B</span></span><span><b>ST BARNABAS</b><small>SCHOOLS</small></span></a>
- <div class="navlinks"><a href="#journey">The journey</a><a href="#story">Our approach</a><a href="#life">School life</a><a href="#admissions">Admissions</a></div>
+ <div class="navlinks"><a class="nav-journey" href="#journey">The journey</a><a class="nav-story" href="#story">Our approach</a><a class="nav-life" href="#life">School life</a><a class="nav-admissions" href="#admissions">Admissions</a></div>
  <a class="nav-action" href="#admissions">Begin a conversation ↗</a><button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button>
 </nav>
 <header class="hero" id="home">
@@ -133,10 +139,7 @@ body{font-family:'Nunito',var(--sans);font-weight:600}
    <div class="hero-links reveal delay"><a class="gold-link" href="#journey">Explore the journey <span>↗</span></a><a class="quiet-link" href="#film">Experience St Barnabas ↓</a></div>
   </div>
   <div class="hero-art" aria-label="Architectural arch motif representing a journey">
-   <div class="orbit-line"></div><div class="hero-frame"><div class="arch"><div class="arch-door"></div></div><div class="student-scene" aria-hidden="true">
-<svg viewBox="0 0 180 300" role="presentation"><defs><linearGradient id="skinA" x2="1" y2="1"><stop stop-color="#a96a43"/><stop offset="1" stop-color="#70402d"/></linearGradient><linearGradient id="shirtA" x2="1" y2="1"><stop stop-color="#f8e7c5"/><stop offset="1" stop-color="#c6a66a"/></linearGradient><linearGradient id="trouserA" x2="1"><stop stop-color="#65442f"/><stop offset="1" stop-color="#302017"/></linearGradient></defs><ellipse cx="91" cy="286" rx="56" ry="9" fill="#100905" opacity=".35"/><path d="M55 193 Q38 221 42 275 L75 275 L87 225 L98 275 L133 275 Q138 220 119 193Z" fill="url(#trouserA)"/><path d="M44 268h35q6 0 8 11H40q-5-5 4-11M98 268h36q8 7 3 11H96q-2-6 2-11" fill="#24170f"/><path d="M49 115 Q29 126 28 178 L42 207 Q84 223 132 205 L145 174 Q139 130 115 115Z" fill="url(#shirtA)" stroke="#a9854c" stroke-width="2"/><path d="M73 117l18 29 17-29" fill="none" stroke="#9a7747" stroke-width="4"/><path d="M62 130l-9 53 22 4 12-43M117 130l12 54-21 4-12-44" fill="none" stroke="#fff8e9" stroke-width="8" stroke-linecap="round"/><path d="M83 143h19v28H83z" fill="#9a7747"/><path d="M85 150h15" stroke="#f8e7c5" stroke-width="2"/><path d="M67 51 Q65 18 96 18 Q129 19 127 57 L122 97 Q112 122 91 122 Q66 117 60 91Z" fill="url(#skinA)"/><path d="M61 60 Q51 23 85 12 Q118 0 132 35 L128 58 Q112 44 94 43 Q78 43 61 60" fill="#21150f"/><path d="M61 55 Q48 37 58 26 Q69 7 96 9 Q125 9 132 35" fill="none" stroke="#120c08" stroke-width="10" stroke-linecap="round"/><ellipse cx="80" cy="70" rx="4" ry="5" fill="#21150f"/><ellipse cx="108" cy="70" rx="4" ry="5" fill="#21150f"/><path d="M86 91q10 9 20-1" fill="none" stroke="#512c20" stroke-width="3" stroke-linecap="round"/><path d="M53 128q-18 8-21 38l14 5 20-34M123 127q23 9 26 39l-15 6-19-34" fill="none" stroke="url(#skinA)" stroke-width="13" stroke-linecap="round"/><path d="M30 167l-8 13 13 5 9-12M147 167l9 12-13 6-9-12" fill="url(#skinA)"/><path d="M67 31q22-23 49-5" stroke="#563421" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
-<svg viewBox="0 0 180 300" role="presentation"><defs><linearGradient id="skinB" x2="1" y2="1"><stop stop-color="#d99a68"/><stop offset="1" stop-color="#a96343"/></linearGradient><linearGradient id="dressB" x2="1" y2="1"><stop stop-color="#d8b66f"/><stop offset="1" stop-color="#916a3c"/></linearGradient></defs><ellipse cx="90" cy="286" rx="53" ry="8" fill="#100905" opacity=".35"/><path d="M68 190h45l20 83H49Z" fill="url(#dressB)"/><path d="M62 266h24l-3 15H57zM103 266h24l8 15h-28z" fill="#f5efe4"/><path d="M58 118Q37 131 39 189l14 20h78l11-22q-1-53-29-69Z" fill="#f5efe4" stroke="#c6a66a" stroke-width="2"/><path d="M75 119l15 25 17-25" fill="none" stroke="#c6a66a" stroke-width="4"/><path d="M79 143h22v30H79z" fill="#a77b43"/><path d="M82 150h16" stroke="#fff8e9" stroke-width="2"/><path d="M62 50Q65 16 94 17q34 0 35 36l-7 46q-8 26-30 26-24-2-30-28Z" fill="url(#skinB)"/><path d="M59 63Q44 26 75 12q36-14 57 17l-5 47q-12-27-37-30-16-2-31 17Z" fill="#21150f"/><path d="M58 53Q37 82 57 113q-2 30 23 34l-6-29q-17-24-10-65M126 48q26 28 7 69 0 24-22 30l8-36q12-28 7-63" fill="#21150f"/><ellipse cx="79" cy="72" rx="4" ry="5" fill="#21150f"/><ellipse cx="107" cy="72" rx="4" ry="5" fill="#21150f"/><path d="M85 93q10 9 20-1" fill="none" stroke="#743d2c" stroke-width="3" stroke-linecap="round"/><path d="M46 134q-18 12-15 40l16 5 17-34M129 134q19 12 19 40l-16 5-16-34" fill="none" stroke="url(#skinB)" stroke-width="13" stroke-linecap="round"/><path d="M32 172l-7 13 14 5 9-13M148 172l8 13-14 5-9-13" fill="url(#skinB)"/><circle cx="61" cy="53" r="5" fill="#e5c47d"/><circle cx="127" cy="53" r="5" fill="#e5c47d"/></svg>
-</div><span class="doodle d1" aria-hidden="true">✦</span><span class="doodle d2" aria-hidden="true">✧</span><span class="doodle d3" aria-hidden="true">↗</span><div class="frame-label"><span>St Barnabas Schools</span><span>01 / The beginning</span></div></div>
+   <div class="orbit-line"></div><div class="hero-frame"><div class="arch"><div class="arch-door"></div></div><span class="doodle d1" aria-hidden="true">✦</span><span class="doodle d2" aria-hidden="true">✧</span><span class="doodle d3" aria-hidden="true">↗</span><div class="frame-label"><span>St Barnabas Schools</span><span>01 / The beginning</span></div></div>
    <div class="hero-stamp">A place<br>to become<small>Est. identity pending</small></div>
   </div>
  </div>
@@ -161,14 +164,14 @@ body{font-family:'Nunito',var(--sans);font-weight:600}
 <section class="chapters" id="journey">
  <div class="wrap">
   <div class="chapters-heading"><div><div class="eyebrow">Three chapters, one journey</div><h2>Every stage<br>opens a new door.</h2></div><p>From first discoveries to future ambitions, each stage is its own chapter in a learner’s story.</p></div>
-  <article class="chapter reveal"><div class="chapter-no">01</div><div class="chapter-copy"><small>The beginning</small><h3>Nursery</h3><p>The first steps into a wider world — a chapter of wonder, exploration and early discovery.</p></div><div class="chapter-media" data-media-slot="nursery"><div class="chapter-characters" aria-hidden="true"><svg viewBox="0 0 100 160"><circle cx="50" cy="27" r="19" fill="#9a5e3b"/><path d="M30 27Q28 4 51 6q24 0 20 24-18-14-41-3" fill="#24170f"/><path d="M28 52q22-12 44 0l8 65H20z" fill="#f5efe4" stroke="#987b4d" stroke-width="2"/><path d="M26 115h20l-3 35H21zM55 115h20l4 35H56z" fill="#513522"/><circle cx="43" cy="29" r="2" fill="#24170f"/><circle cx="58" cy="29" r="2" fill="#24170f"/><path d="M44 39q7 6 13 0" stroke="#5d3527" fill="none" stroke-width="2"/></svg><svg viewBox="0 0 100 160"><circle cx="50" cy="27" r="19" fill="#c9875b"/><path d="M30 27Q28 4 51 6q24 0 20 24-18-14-41-3" fill="#24170f"/><path d="M28 52q22-12 44 0l8 65H20z" fill="#c6a66a" stroke="#987b4d" stroke-width="2"/><path d="M26 115h20l-3 35H21zM55 115h20l4 35H56z" fill="#513522"/><circle cx="43" cy="29" r="2" fill="#24170f"/><circle cx="58" cy="29" r="2" fill="#24170f"/><path d="M44 39q7 6 13 0" stroke="#743d2c" fill="none" stroke-width="2"/></svg></div><div class="mini-arch"></div><span>Nursery · photography / video</span></div></article>
-  <article class="chapter reveal"><div class="chapter-no">02</div><div class="chapter-copy"><small>The unfolding</small><h3>Primary</h3><p>A growing world of ideas, new skills and confidence — with every question opening another door.</p></div><div class="chapter-media" data-media-slot="primary"><div class="chapter-characters" aria-hidden="true"><svg viewBox="0 0 100 160"><circle cx="50" cy="27" r="19" fill="#9a5e3b"/><path d="M30 27Q28 4 51 6q24 0 20 24-18-14-41-3" fill="#24170f"/><path d="M28 52q22-12 44 0l8 65H20z" fill="#f5efe4" stroke="#987b4d" stroke-width="2"/><path d="M26 115h20l-3 35H21zM55 115h20l4 35H56z" fill="#513522"/><circle cx="43" cy="29" r="2" fill="#24170f"/><circle cx="58" cy="29" r="2" fill="#24170f"/><path d="M44 39q7 6 13 0" stroke="#5d3527" fill="none" stroke-width="2"/></svg><svg viewBox="0 0 100 160"><circle cx="50" cy="27" r="19" fill="#c9875b"/><path d="M30 27Q28 4 51 6q24 0 20 24-18-14-41-3" fill="#24170f"/><path d="M28 52q22-12 44 0l8 65H20z" fill="#c6a66a" stroke="#987b4d" stroke-width="2"/><path d="M26 115h20l-3 35H21zM55 115h20l4 35H56z" fill="#513522"/><circle cx="43" cy="29" r="2" fill="#24170f"/><circle cx="58" cy="29" r="2" fill="#24170f"/><path d="M44 39q7 6 13 0" stroke="#743d2c" fill="none" stroke-width="2"/></svg></div><div class="mini-arch"></div><span>Primary · photography / video</span></div></article>
-  <article class="chapter reveal"><div class="chapter-no">03</div><div class="chapter-copy"><small>The becoming</small><h3>Secondary</h3><p>A time to deepen knowledge, discover direction and prepare for the possibilities ahead.</p></div><div class="chapter-media" data-media-slot="secondary"><div class="chapter-characters" aria-hidden="true"><svg viewBox="0 0 100 160"><circle cx="50" cy="27" r="19" fill="#9a5e3b"/><path d="M30 27Q28 4 51 6q24 0 20 24-18-14-41-3" fill="#24170f"/><path d="M28 52q22-12 44 0l8 65H20z" fill="#f5efe4" stroke="#987b4d" stroke-width="2"/><path d="M26 115h20l-3 35H21zM55 115h20l4 35H56z" fill="#513522"/><circle cx="43" cy="29" r="2" fill="#24170f"/><circle cx="58" cy="29" r="2" fill="#24170f"/><path d="M44 39q7 6 13 0" stroke="#5d3527" fill="none" stroke-width="2"/></svg><svg viewBox="0 0 100 160"><circle cx="50" cy="27" r="19" fill="#c9875b"/><path d="M30 27Q28 4 51 6q24 0 20 24-18-14-41-3" fill="#24170f"/><path d="M28 52q22-12 44 0l8 65H20z" fill="#c6a66a" stroke="#987b4d" stroke-width="2"/><path d="M26 115h20l-3 35H21zM55 115h20l4 35H56z" fill="#513522"/><circle cx="43" cy="29" r="2" fill="#24170f"/><circle cx="58" cy="29" r="2" fill="#24170f"/><path d="M44 39q7 6 13 0" stroke="#743d2c" fill="none" stroke-width="2"/></svg></div><div class="mini-arch"></div><span>Secondary · photography / video</span></div></article>
+  <article class="chapter reveal"><div class="chapter-no">01</div><div class="chapter-copy"><small>The beginning</small><h3>Nursery</h3><p>The first steps into a wider world — a chapter of wonder, exploration and early discovery.</p></div><div class="chapter-media" data-media-slot="nursery"><div class="mini-arch"></div><span>Nursery · photography / video</span></div></article>
+  <article class="chapter reveal"><div class="chapter-no">02</div><div class="chapter-copy"><small>The unfolding</small><h3>Primary</h3><p>A growing world of ideas, new skills and confidence — with every question opening another door.</p></div><div class="chapter-media" data-media-slot="primary"><div class="mini-arch"></div><span>Primary · photography / video</span></div></article>
+  <article class="chapter reveal"><div class="chapter-no">03</div><div class="chapter-copy"><small>The becoming</small><h3>Secondary</h3><p>A time to deepen knowledge, discover direction and prepare for the possibilities ahead.</p></div><div class="chapter-media" data-media-slot="secondary"><div class="mini-arch"></div><span>Secondary · photography / video</span></div></article>
  </div>
 </section>
 <section class="story" id="story">
  <div class="wrap story-grid">
-  <div class="story-art reveal"><div class="arch"><div class="arch-door"></div></div><div class="story-kids" aria-hidden="true"><div class="chapter-characters" aria-hidden="true"><svg viewBox="0 0 100 160"><circle cx="50" cy="27" r="19" fill="#9a5e3b"/><path d="M30 27Q28 4 51 6q24 0 20 24-18-14-41-3" fill="#24170f"/><path d="M28 52q22-12 44 0l8 65H20z" fill="#f5efe4" stroke="#987b4d" stroke-width="2"/><path d="M26 115h20l-3 35H21zM55 115h20l4 35H56z" fill="#513522"/><circle cx="43" cy="29" r="2" fill="#24170f"/><circle cx="58" cy="29" r="2" fill="#24170f"/><path d="M44 39q7 6 13 0" stroke="#5d3527" fill="none" stroke-width="2"/></svg><svg viewBox="0 0 100 160"><circle cx="50" cy="27" r="19" fill="#c9875b"/><path d="M30 27Q28 4 51 6q24 0 20 24-18-14-41-3" fill="#24170f"/><path d="M28 52q22-12 44 0l8 65H20z" fill="#c6a66a" stroke="#987b4d" stroke-width="2"/><path d="M26 115h20l-3 35H21zM55 115h20l4 35H56z" fill="#513522"/><circle cx="43" cy="29" r="2" fill="#24170f"/><circle cx="58" cy="29" r="2" fill="#24170f"/><path d="M44 39q7 6 13 0" stroke="#743d2c" fill="none" stroke-width="2"/></svg></div></div></div>
+  <div class="story-art reveal"><div class="arch"><div class="arch-door"></div></div></div>
   <div class="story-copy reveal delay"><div class="eyebrow">The philosophy behind the journey</div><h2>Every child’s story deserves room to grow.</h2><p>The best school experiences help learners build knowledge while discovering their strengths, developing character and finding the confidence to shape their own future.</p><p>As we receive the school’s official story, values and leadership message, this chapter will be updated with their words — not assumptions.</p><div class="values-line"><span>Learning</span><span>Character</span><span>Possibility</span></div></div>
  </div>
 </section>
