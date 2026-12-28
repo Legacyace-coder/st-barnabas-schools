@@ -161,6 +161,32 @@ body{font-family:'Nunito',sans-serif}
 .admissions-inner:before{border-radius:25px 25px 25px 7px}
 .intro-index b{font-family:'Chewy',sans-serif;font-style:normal}
 @media(max-width:650px){.hero h1{font-size:clamp(54px,15vw,82px)}.hero-stamp{width:88px;height:88px}.navlinks a,.navlinks summary{font-size:15px}}
+
+/* HOME HERO — PHOTOGRAPHIC LAYERS WITH THE ST BARNABAS BROWN PALETTE */
+.hero{isolation:isolate;background:linear-gradient(120deg,#21150f,#382419 58%,#21150f)}
+.hero:before{content:"";position:absolute;inset:0;z-index:0;background-image:linear-gradient(90deg,#21150ff5 0%,#21150fe8 29%,#382419b8 58%,#21150f55 100%),linear-gradient(0deg,#21150f88 0%,transparent 48%),url("https://images.pexels.com/photos/30058872/pexels-photo-30058872.jpeg?auto=compress&cs=tinysrgb&w=2000");background-size:cover;background-position:center 42%;opacity:.9;transform:scale(1.015)}
+.hero:after{z-index:1;opacity:.24;mask-image:linear-gradient(90deg,transparent,#000 38%,#000)}
+.hero-grid{z-index:2}
+.hero-frame{box-shadow:0 25px 70px #10090488,0 0 0 8px #c6a66a12}
+.hero-frame:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#21150f0d 35%,#21150f8c 100%);pointer-events:none}
+.hero-frame .media-photo{filter:saturate(.82) sepia(.12) contrast(1.04)}
+.hero-frame .image-note{z-index:3}
+.hero-frame .arch,.hero-frame .doodle,.hero-frame .frame-label{z-index:4}
+.hero-stamp{z-index:5;box-shadow:0 8px 30px #10090488,0 0 0 7px #c6a66a18;background:linear-gradient(145deg,#49301f,#21150f)}
+.hero-copy{position:relative}
+.hero-lead{color:#e0d1ba}
+@media(max-width:650px){.hero:before{background-position:62% center;background-image:linear-gradient(180deg,#21150fef 0%,#21150fdb 40%,#21150f7a 75%,#21150fe8 100%),url("https://images.pexels.com/photos/30058872/pexels-photo-30058872.jpeg?auto=compress&cs=tinysrgb&w=1400");opacity:.9}.hero-frame{box-shadow:0 16px 45px #10090488}}
+/* Make each learning-stage chapter an obvious, keyboard-accessible destination */
+.chapter-link{position:relative;isolation:isolate;transition:background .25s,transform .25s}
+.chapter-link-hit{position:absolute;inset:0;z-index:6;display:block;cursor:pointer}
+.chapter-link:hover{background:#eadfc04d}
+.chapter-link:hover .chapter-media{transform:translateY(-4px);box-shadow:0 12px 28px #4a321c22}
+.chapter-media{transition:transform .25s,box-shadow .25s}
+.chapter-link:focus-within{outline:3px solid #a9854c;outline-offset:5px}
+.chapter-link:focus-within .chapter-copy h3{text-decoration:underline;text-decoration-color:#a9854c;text-decoration-thickness:3px;text-underline-offset:7px}
+.chapter-link .chapter-copy:after{content:"Explore this stage  ↗";display:inline-flex;margin-top:8px;padding:9px 14px;background:#c6a66a;color:#24170f;border-radius:999px 999px 999px 8px;font:800 13px 'Baloo 2','Nunito',sans-serif;box-shadow:3px 4px 0 #8b673d55}
+@media(prefers-reduced-motion:reduce){.chapter-link,.chapter-media{transition:none}}
+
 </style>
 </head>
 <body>
@@ -203,9 +229,9 @@ body{font-family:'Nunito',sans-serif}
 <section class="chapters" id="journey">
  <div class="wrap">
   <div class="chapters-heading"><div><div class="eyebrow">Three chapters, one journey</div><h2>Every stage<br>opens a new door.</h2></div><p>From first discoveries to future ambitions, each stage is its own chapter in a learner’s story.</p></div>
-  <article class="chapter reveal"><div class="chapter-no">01</div><div class="chapter-copy"><small>The beginning</small><h3>Nursery</h3><p>The first steps into a wider world — a chapter of wonder, exploration and early discovery.</p></div><div class="chapter-media" data-media-slot="nursery"><img class="media-photo" src="https://images.pexels.com/photos/35610368/pexels-photo-35610368/free-photo-of-children-learning-alphabet-in-liberian-classroom.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Young children learning letters with a teacher in a classroom in Liberia" loading="lazy"><span class="image-note">Illustrative · Pexels</span><div class="mini-arch"></div><span>Nursery · photography / video</span></div></article>
-  <article class="chapter reveal"><div class="chapter-no">02</div><div class="chapter-copy"><small>The unfolding</small><h3>Primary</h3><p>A growing world of ideas, new skills and confidence — with every question opening another door.</p></div><div class="chapter-media" data-media-slot="primary"><img class="media-photo" src="https://images.pexels.com/photos/34211750/pexels-photo-34211750.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="African students working together on a classroom learning assignment" loading="lazy"><span class="image-note">Illustrative · Pexels</span><div class="mini-arch"></div><span>Primary · photography / video</span></div></article>
-  <article class="chapter reveal"><div class="chapter-no">03</div><div class="chapter-copy"><small>The becoming</small><h3>Secondary</h3><p>A time to deepen knowledge, discover direction and prepare for the possibilities ahead.</p></div><div class="chapter-media" data-media-slot="secondary"><img class="media-photo" src="https://images.pexels.com/photos/25457343/pexels-photo-25457343.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="African schoolchildren learning together in an outdoor classroom" loading="lazy"><span class="image-note">Illustrative · Pexels</span><div class="mini-arch"></div><span>Secondary · photography / video</span></div></article>
+  <article class="chapter chapter-link reveal"><a class="chapter-link-hit" href="nursery.html" aria-label="Explore Nursery School"></a><div class="chapter-no">01</div><div class="chapter-copy"><small>The beginning</small><h3>Nursery</h3><p>The first steps into a wider world — a chapter of wonder, exploration and early discovery.</p></div><div class="chapter-media" data-media-slot="nursery"><img class="media-photo" src="https://images.pexels.com/photos/35610368/pexels-photo-35610368/free-photo-of-children-learning-alphabet-in-liberian-classroom.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Young children learning letters with a teacher in a classroom in Liberia" loading="lazy"><span class="image-note">Illustrative · Pexels</span><div class="mini-arch"></div><span>Nursery · photography / video</span></div></article>
+  <article class="chapter chapter-link reveal"><a class="chapter-link-hit" href="primary.html" aria-label="Explore Primary School"></a><div class="chapter-no">02</div><div class="chapter-copy"><small>The unfolding</small><h3>Primary</h3><p>A growing world of ideas, new skills and confidence — with every question opening another door.</p></div><div class="chapter-media" data-media-slot="primary"><img class="media-photo" src="https://images.pexels.com/photos/34211750/pexels-photo-34211750.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="African students working together on a classroom learning assignment" loading="lazy"><span class="image-note">Illustrative · Pexels</span><div class="mini-arch"></div><span>Primary · photography / video</span></div></article>
+  <article class="chapter chapter-link reveal"><a class="chapter-link-hit" href="secondary.html" aria-label="Explore Secondary School"></a><div class="chapter-no">03</div><div class="chapter-copy"><small>The becoming</small><h3>Secondary</h3><p>A time to deepen knowledge, discover direction and prepare for the possibilities ahead.</p></div><div class="chapter-media" data-media-slot="secondary"><img class="media-photo" src="https://images.pexels.com/photos/25457343/pexels-photo-25457343.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="African schoolchildren learning together in an outdoor classroom" loading="lazy"><span class="image-note">Illustrative · Pexels</span><div class="mini-arch"></div><span>Secondary · photography / video</span></div></article>
  </div>
 </section>
 <section class="story" id="story">
