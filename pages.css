@@ -119,3 +119,33 @@ body.stage-secondary{--stage:#bd985c;--stage-soft:#e9d8b5;--stage-ink:#4b3522;--
 .stage-primary .page-hero:after{content:"✎"}
 .stage-secondary .page-hero:after{content:"✧"}
 @media(max-width:680px){.stage-nursery .page-hero:after,.stage-primary .page-hero:after,.stage-secondary .page-hero:after{right:5%;bottom:8%;font-size:82px;opacity:.1}}
+
+/* ST BARNABAS SCHOOL GALLERY */
+.gallery-intro{padding:54px 0 28px;background:var(--ivory);color:var(--night)}
+.gallery-intro p{max-width:760px;color:#756652;line-height:1.85;font-size:15px}
+.gallery-notice{margin-top:22px;padding:15px 18px;border-left:4px solid var(--gold);background:#eadfc9;color:#5b432a;font-size:13px;line-height:1.65;border-radius:0 14px 14px 0}
+.gallery-shell{padding:34px 0 100px;background:var(--ivory);color:var(--night)}
+.gallery-filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}
+.gallery-filter{border:1.5px solid #b99a65;background:#fff9ed;color:#563925;border-radius:999px 999px 999px 9px;padding:10px 16px;font:800 14px var(--play);cursor:pointer;transition:.2s}
+.gallery-filter:hover,.gallery-filter[aria-pressed="true"]{background:#563925;color:#fff0d2;box-shadow:3px 4px 0 #b99a6588;transform:translateY(-2px)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gallery-card{border:1.5px solid #c6a66a;background:#fffaf1;border-radius:22px 22px 22px 7px;overflow:hidden;box-shadow:5px 6px 0 #b99a6533;transition:transform .25s,box-shadow .25s}
+.gallery-card:hover{transform:translateY(-5px);box-shadow:8px 10px 0 #b99a6544}
+.gallery-card[hidden]{display:none}
+.gallery-open{display:block;width:100%;padding:0;border:0;background:#2b1b12;cursor:zoom-in;text-align:left;position:relative;aspect-ratio:4/3;overflow:hidden}
+.gallery-open img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.gallery-card:hover .gallery-open img{transform:scale(1.045)}
+.gallery-open:after{content:"View photograph ↗";position:absolute;right:14px;bottom:14px;background:#21150fdd;color:#fff0d2;border:1px solid #c6a66a99;padding:7px 11px;border-radius:999px;font:800 11px var(--play)}
+.gallery-caption{padding:16px 18px 18px}
+.gallery-caption small{display:block;color:#9a7848;font:800 12px var(--play);margin-bottom:5px}
+.gallery-caption h3{font:400 23px var(--round);margin:0 0 6px;color:#382419}
+.gallery-caption p{margin:0;color:#796b58;font-size:12px;line-height:1.6}
+.gallery-modal{position:fixed;inset:0;z-index:100;background:#120b07f2;display:none;align-items:center;justify-content:center;padding:24px}
+.gallery-modal.open{display:flex}
+.gallery-modal-inner{width:min(1050px,100%);max-height:92vh;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:12px;position:relative}
+.gallery-modal img{width:100%;height:min(76vh,760px);object-fit:contain;background:#080503}
+.gallery-modal-caption{color:#f5efe4;text-align:center;font:700 14px var(--play)}
+.gallery-close{position:absolute;right:0;top:-46px;width:40px;height:40px;border:1px solid #c6a66a;background:#21150f;color:#fff0d2;border-radius:50%;font-size:24px;cursor:pointer}
+.gallery-empty{grid-column:1/-1;padding:40px;text-align:center;color:#756652}
+@media(max-width:850px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gallery-grid{grid-template-columns:1fr}.gallery-shell{padding:24px 0 65px}.gallery-open{aspect-ratio:5/4}.gallery-modal{padding:12px}.gallery-modal img{height:72vh}}
