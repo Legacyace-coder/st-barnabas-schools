@@ -7,7 +7,7 @@
 <title>St Barnabas Schools — A Journey of Excellence</title>
 <meta name="description" content="Discover the St Barnabas Schools journey. Nursery, Primary and Secondary education in one connected school community.">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap');
 :root{--night:#21150f;--brown:#382419;--brown2:#563925;--ivory:#f5efe4;--paper:#fbf8f1;--gold:#c6a66a;--pale:#e5d4ad;--glow:#f1d58e;--muted:#a99a86;--line:#d8c8ac;--serif:'Fredoka',sans-serif;--sans:'Nunito',Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--night);color:var(--ivory);font-family:'Nunito',var(--sans);font-weight:600;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1240px,88%);margin:auto}.eyebrow{font-size:10px;letter-spacing:.23em;text-transform:uppercase;color:var(--gold);font-weight:700}.serif{font-family:'Fredoka',var(--serif);font-weight:500}
 .nav{height:82px;position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid #ffffff12;transition:.35s}.nav.scrolled{height:68px;background:#21150feF;backdrop-filter:blur(16px);border-color:#c6a66a30}.identity{display:flex;align-items:center;gap:13px}.crest-slot{width:43px;height:48px;border:1px solid var(--gold);display:grid;place-items:center;position:relative;color:var(--pale);font-family:var(--serif);font-size:18px}.crest-slot:before{content:"";position:absolute;inset:4px;border:1px solid #c6a66a66}.identity b{font-family:var(--serif);font-size:16px;letter-spacing:.08em;font-weight:600}.identity small{display:block;color:var(--gold);font-size:8px;letter-spacing:.27em;margin-top:4px}.navlinks{display:flex;gap:30px;align-items:center;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#e6d9c4}.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--glow)}.nav-action{border:1px solid var(--gold);padding:12px 18px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--pale)}.menu{display:none;background:none;border:1px solid #c6a66a88;color:var(--ivory);padding:8px 12px}
@@ -135,6 +135,32 @@ body{font-family:'Nunito',var(--sans);font-weight:600}
 .media-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.image-note{position:absolute;z-index:4;right:20px;bottom:18px;padding:6px 9px;background:#160e0ac9;color:#f1dfbd;font:700 8px var(--sans);letter-spacing:.08em;text-transform:uppercase}
 .hero-frame>.media-photo{opacity:.62}.hero-frame>.arch,.hero-frame>.frame-label{z-index:2}.film-window>.media-photo{opacity:.48}.film-window>div:not(.image-note),.film-window>.film-meta{position:relative;z-index:2}.film-window>div:first-of-type{padding:24px;text-shadow:0 2px 12px #160e0a}.chapter-media>.media-photo{opacity:.82}.chapter-media>.mini-arch,.chapter-media>span{position:relative;z-index:2}.chapter-media>.mini-arch{border-color:#f5e7c8}.chapter-media>span{color:#fff;text-shadow:0 2px 8px #160e0a}.story-art>.media-photo{opacity:.52}.story-art>.arch{position:relative;z-index:2}.life-large>.media-photo,.life-tile>.media-photo{opacity:.42}.life-large>*:not(.media-photo):not(.image-note){position:relative;z-index:2}.life-tile>*:not(.media-photo):not(.image-note){position:relative;z-index:2}.life-tile{position:relative;overflow:hidden}.life-tile .media-photo{opacity:.26}
 @media(max-width:650px){.nav-dropdown{width:100%}.nav-dropdown>summary{font-size:11px;padding:8px 0}.nav-dropdown .dropdown-menu{position:static;box-shadow:none;border:0;border-left:1px solid #c6a66a66;margin:10px 0 8px 8px;padding:5px 8px}.nav-dropdown .dropdown-menu a{font-size:10px}}
+
+/* Playful St Barnabas visual refresh */
+:root{--serif:'Chewy','Fredoka',sans-serif;--round:'Chewy','Fredoka',sans-serif;--play:'Baloo 2','Nunito',sans-serif}
+body{font-family:'Nunito',sans-serif}
+.identity b,.hero h1,.intro h2,.section-top h2,.chapters-heading h2,.chapter-copy h3,.story-copy h2,.life-head h2,.life-large h3,.admissions h2,.film-window h3{font-family:'Chewy','Fredoka',sans-serif;font-weight:400;letter-spacing:0;line-height:1.03}
+.hero h1{font-size:clamp(58px,8vw,106px);text-shadow:3px 4px 0 #8c633f55}
+.hero h1 em{color:#f6d995}
+.navlinks{font-family:'Baloo 2',sans-serif;font-size:14px;font-weight:800;letter-spacing:0;text-transform:none}
+.navlinks a,.navlinks summary{border-radius:999px 999px 999px 12px}
+.navlinks a:hover{transform:translateY(-3px) rotate(-1deg)}
+.nav-action,.gold-link{font-family:'Baloo 2',sans-serif;font-size:15px;font-weight:800;letter-spacing:0;text-transform:none;border:2px solid #f5dfa9;border-radius:999px 999px 999px 13px;box-shadow:4px 5px 0 #8b673d}
+.gold-link:hover,.nav-action:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:6px 8px 0 #8b673d}
+.eyebrow,.hero-overline,.frame-label,.film-meta,.chapter-copy small,.values-line span,.life-tile span,.life-large small,.footer-links{font-family:'Baloo 2',sans-serif;font-weight:800;letter-spacing:.05em;text-transform:none}
+.hero-stamp{border:2px dashed var(--gold);box-shadow:4px 5px 0 #8b673d55;transform:rotate(-8deg);font-family:'Chewy',sans-serif}
+.hero-frame,.film-window,.chapter-media,.story-art,.life-large,.life-tile{border-radius:30px 30px 30px 9px}
+.hero-frame{border:2px solid #c6a66a99;box-shadow:10px 12px 0 #120b0766}
+.chapter-media{border:2px solid #b8945b}
+.chapter-media:after{content:"✦  ✧";position:absolute;right:20px;top:15px;color:#946e3e;font:24px 'Baloo 2';z-index:3}
+.chapter-copy h3:after{height:5px;border-radius:10px}
+.values-line span{border:1.5px dashed #c6a66a;border-radius:999px 999px 999px 7px;font-size:12px}
+.life-large,.life-tile{box-shadow:5px 6px 0 #8b673d22}
+.life-tile{border:1.5px solid #c6a66a55}
+.admissions-inner{border:2px dashed #c6a66a;border-radius:32px 32px 32px 10px;box-shadow:8px 9px 0 #120b0755}
+.admissions-inner:before{border-radius:25px 25px 25px 7px}
+.intro-index b{font-family:'Chewy',sans-serif;font-style:normal}
+@media(max-width:650px){.hero h1{font-size:clamp(54px,15vw,82px)}.hero-stamp{width:88px;height:88px}.navlinks a,.navlinks summary{font-size:15px}}
 </style>
 </head>
 <body>
