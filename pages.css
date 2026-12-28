@@ -73,3 +73,49 @@ body{font-family:var(--body);font-weight:650;background:#21150f}
 .school-icon{display:block;width:43px;height:43px;overflow:visible;stroke:currentColor}
 .icon.sticker-icon{color:#5b3a23}
 @media(max-width:680px){.school-icon{width:39px;height:39px}}
+
+
+/* DISTINCT LEARNING-STAGE IDENTITIES — ONE ST BARNABAS FAMILY */
+body.stage-nursery{--stage:#b8c99c;--stage-soft:#e4ebd6;--stage-ink:#405239;--stage-glow:#f2d6a0}
+body.stage-primary{--stage:#d69a62;--stage-soft:#f5dfc7;--stage-ink:#74472b;--stage-glow:#f4cf7b}
+body.stage-secondary{--stage:#bd985c;--stage-soft:#e9d8b5;--stage-ink:#4b3522;--stage-glow:#f5d98e}
+.stage-nursery .page-hero{background:radial-gradient(ellipse at 80% 22%,#b8c99c55,transparent 35%),radial-gradient(circle at 12% 80%,#f2d6a022 0 90px,transparent 92px),linear-gradient(125deg,#29251b,#3e422b 68%,#2c2418)}
+.stage-nursery .page-hero:before{background-image:radial-gradient(#e5d8a8 1.5px,transparent 1.8px);background-size:29px 29px;opacity:.24}
+.stage-nursery .page-hero h1 em{color:#dce9bc;text-shadow:3px 4px 0 #34452e}
+.stage-nursery .content:not(.dark){background:#f4f0e2}
+.stage-nursery .content.dark{background:linear-gradient(135deg,#303c2b,#3d3825)}
+.stage-nursery .tile{border-color:#bdc99e;border-radius:34px 34px 34px 12px;box-shadow:5px 7px 0 #82936b55}
+.stage-nursery .tile .icon{background:linear-gradient(145deg,#f6f3d9,#dce7c5);border-color:#93a77b}
+.stage-nursery .callout{background:#edf0dd;border-color:#8fa476}
+.stage-nursery .eyebrow{color:#9a814d}
+.stage-nursery .content.dark .eyebrow{color:#d9d99c}
+
+.stage-primary .page-hero{background:radial-gradient(ellipse at 85% 16%,#d69a6255,transparent 34%),repeating-linear-gradient(0deg,transparent 0 39px,#e7c28b0b 40px 41px),linear-gradient(125deg,#29180f,#55321f 70%,#342116)}
+.stage-primary .page-hero:before{background-image:linear-gradient(90deg,#e4c28b18 1px,transparent 1px),linear-gradient(#e4c28b18 1px,transparent 1px);background-size:34px 34px;opacity:.35}
+.stage-primary .page-hero h1 em{color:#f1c98e;text-shadow:3px 4px 0 #713e25}
+.stage-primary .content:not(.dark){background:#f7ecdc}
+.stage-primary .content.dark{background:linear-gradient(135deg,#4a2b1a,#302015)}
+.stage-primary .tile{border-color:#d8ad7c;border-radius:18px 28px 18px 28px;box-shadow:5px 6px 0 #b8794b44}
+.stage-primary .tile .icon{background:linear-gradient(145deg,#fff0d7,#f0c99e);border-color:#c58a58}
+.stage-primary .callout{background:#f7dfc2;border-color:#c58a58}
+.stage-primary .eyebrow{color:#a56b42}
+.stage-primary .content.dark .eyebrow{color:#e4bd83}
+
+.stage-secondary .page-hero{background:radial-gradient(ellipse at 80% 18%,#bd985c55,transparent 32%),linear-gradient(115deg,#17120e,#382719 58%,#20160f)}
+.stage-secondary .page-hero:before{background-image:linear-gradient(135deg,transparent 48%,#d9b77818 49%,#d9b77818 50%,transparent 51%);background-size:30px 30px;opacity:.55}
+.stage-secondary .page-hero h1{letter-spacing:.015em;text-shadow:2px 3px 0 #080604}
+.stage-secondary .page-hero h1 em{color:#e6c47f;text-shadow:2px 3px 0 #6d4c2a}
+.stage-secondary .content:not(.dark){background:#eee7d9}
+.stage-secondary .content.dark{background:linear-gradient(135deg,#211811,#39291d)}
+.stage-secondary .tile{border:1px solid #b99761;border-radius:12px 12px 12px 3px;box-shadow:4px 5px 0 #120c08}
+.stage-secondary .tile .icon{background:linear-gradient(145deg,#f2e6c9,#d4b77c);border-style:solid;border-color:#a88951;border-radius:12px 12px 12px 3px;transform:none}
+.stage-secondary .tile:nth-child(2n) .icon{transform:none}
+.stage-secondary .callout{background:#e8dcc3;border-style:solid;border-radius:12px 12px 12px 3px}
+.stage-secondary .eyebrow{color:#9a7741}
+.stage-secondary .content.dark .eyebrow{color:#e0c17d}
+
+.stage-nursery .page-hero:after,.stage-primary .page-hero:after,.stage-secondary .page-hero:after{position:absolute;right:6%;bottom:14%;font:400 clamp(80px,13vw,150px) var(--round);line-height:1;opacity:.12;color:var(--stage-glow);pointer-events:none}
+.stage-nursery .page-hero:after{content:"✿"}
+.stage-primary .page-hero:after{content:"✎"}
+.stage-secondary .page-hero:after{content:"✧"}
+@media(max-width:680px){.stage-nursery .page-hero:after,.stage-primary .page-hero:after,.stage-secondary .page-hero:after{right:5%;bottom:8%;font-size:82px;opacity:.1}}
