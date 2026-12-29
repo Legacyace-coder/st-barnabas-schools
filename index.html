@@ -203,6 +203,12 @@ body{font-family:'Nunito',sans-serif}
 .nav .menu{color:#49311f;background:#f0e3c9;border-color:#c6a66a}
 @media(max-width:850px){.nav .navlinks{gap:0}.nav .navlinks>a,.nav .navlinks>.nav-dropdown>summary{font-size:12px;padding:8px 7px}}
 @media(max-width:650px){.nav{background:#fff9ee!important}.navlinks{background:#fff9ee!important;border-bottom:2px solid #d8c49d!important;gap:3px;padding:18px 6%!important}.nav .navlinks>a,.nav .navlinks>.nav-dropdown>summary{font-size:16px;padding:12px 14px}.nav .nav-dropdown{width:100%}.nav .dropdown-menu{background:#f8efdf!important;border:0!important;border-left:2px solid #c6a66a!important;box-shadow:none!important;border-radius:0!important;margin:0 0 5px 14px;padding:5px 8px}}
+
+/* Keep the same outlined SVG icon system on homepage dropdown links */
+.nav .navlinks>a:before,.nav .navlinks .dropdown-menu a:before{content:none!important;display:none!important}
+.nav .navlinks .dropdown-menu a{display:flex;align-items:center;gap:9px;color:#563b26!important;font:800 14px var(--play);padding:10px 12px;border-radius:12px!important}
+.nav .navlinks .dropdown-menu a:hover{background:#f0e3c9!important;color:#714b25!important}
+.nav .navlinks .nav-icon{width:16px;height:16px;flex:0 0 16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 </style>
 </head>
 <body>
