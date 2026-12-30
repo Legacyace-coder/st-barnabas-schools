@@ -15,7 +15,7 @@ html,body{inline-size:100%;max-inline-size:100%;overflow-x:clip}
  #home .hero-art{grid-column:1!important;grid-row:2!important;width:100%!important;height:clamp(250px,58vw,410px)!important;min-height:0!important;margin:0!important}
  #home .hero-frame{width:min(82%,560px)!important;height:92%!important;right:5%!important;top:2%!important}
  #home .hero-stamp{left:0!important;bottom:5%!important;width:82px!important;height:82px!important}
- #home .hero h1{max-width:100%!important;font-size:clamp(46px,9vw,72px)!important;line-height:1.02!important;overflow-wrap:anywhere}
+ #home h1{max-width:100%!important;font-size:clamp(46px,9vw,72px)!important;line-height:1.02!important;overflow-wrap:anywhere}
  #home .hero-lead{max-width:100%!important}
  #nav{display:grid!important;grid-template-columns:minmax(0,1fr) 48px!important;grid-template-rows:70px!important;height:70px!important;min-height:70px!important;padding:0 5%!important;align-items:center!important;overflow:visible!important}
  #nav>.identity{grid-column:1!important;grid-row:1!important;min-width:0!important}
@@ -31,13 +31,14 @@ html,body{inline-size:100%;max-inline-size:100%;overflow-x:clip}
 @media(max-width:420px){
  #home>.hero-grid{width:90%!important;gap:8px!important}
  #home .hero-copy{padding-top:10px!important}
- #home .hero h1{font-size:clamp(43px,12vw,58px)!important}
+ #home h1{font-size:clamp(43px,12vw,58px)!important}
  #home .hero-art{height:clamp(235px,72vw,310px)!important}
  #home .hero-stamp{width:70px!important;height:70px!important}
 }
 @media(min-width:901px) and (max-width:1100px){
- #home>.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:2.5vw!important}
- #home .hero-art{height:clamp(360px,48vw,500px)!important;min-height:0!important}
- #home .hero h1{font-size:clamp(52px,6vw,76px)!important}
+ #home>.hero-grid{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto!important;width:min(90%,760px)!important;margin-inline:auto!important;gap:18px!important}
+ #home .hero-copy{grid-column:1!important;grid-row:1!important;padding:18px 0 0!important}
+ #home .hero-art{grid-column:1!important;grid-row:2!important;width:100%!important;height:clamp(340px,48vw,500px)!important;min-height:0!important}
+ #home h1{font-size:clamp(52px,6vw,76px)!important}
 }
 @media(prefers-reduced-motion:reduce){#home *{scroll-behavior:auto!important}}
