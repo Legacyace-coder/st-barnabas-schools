@@ -30,7 +30,7 @@
       var status=document.createElement('span');
       status.className='sbs-inline-loading';status.setAttribute('role','status');
       status.innerHTML='<span class="sbs-mini-book" aria-hidden="true"></span><span></span>';
-      status.lastElementChild.textContent=message||'Preparing your next chapter…';
+      status.lastElementChild.textContent=message||'Loading…';
       node.appendChild(status);
       return function(){status.remove();};
     },
