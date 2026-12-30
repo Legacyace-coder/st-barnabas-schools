@@ -35,3 +35,91 @@
 @media(prefers-reduced-motion:reduce){.sbs-loader-stars,.sbs-reading-scene,.sbs-loader-book,.sbs-loader-track span,.sbs-image-loading,.sbs-mini-book:before,.sbs-mini-book:after{animation:none!important}.sbs-opening-loader{transition:none}.sbs-loader-track span{width:100%}}
 
 .sbs-loading-active{overflow:hidden}
+
+/* REWORKED OPENING: immersive illustrated storybook stage */
+.sbs-opening-loader{
+ background:
+  radial-gradient(ellipse at 50% 38%,#8d6845 0%,#5a3c28 25%,#302016 62%,#1a100b 100%);
+ padding:clamp(18px,4vh,42px) 16px;
+}
+.sbs-opening-loader:before{
+ content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+ background:
+  radial-gradient(ellipse at 7% 70%,#b58b5840 0 12%,transparent 34%),
+  radial-gradient(ellipse at 93% 25%,#e3c18b24 0 10%,transparent 32%),
+  radial-gradient(circle at 50% 42%,transparent 0 25%,#160d0877 82%);
+}
+.sbs-opening-loader:after{
+ content:"";position:absolute;inset:18px;border:1px solid #e5d4ad40;
+ border-radius:clamp(18px,3vw,34px);pointer-events:none;
+ box-shadow:inset 0 0 70px #160d0833;
+}
+.sbs-loader-stars{opacity:.42;background-size:93px 93px,173px 173px}
+.sbs-opening-inner{
+ width:min(720px,92vw);min-height:min(680px,88svh);
+ justify-content:center;padding:clamp(20px,4vh,42px) 0;
+}
+.sbs-reading-scene{
+ position:relative;isolation:isolate;width:min(500px,84vw);
+ aspect-ratio:560/430;display:grid;place-items:center;
+ margin:0 auto clamp(8px,2vh,20px);padding:0;
+ border-radius:48% 48% 34% 34%;
+ background:
+  radial-gradient(ellipse at 50% 58%,#f5dfb56e 0 20%,transparent 62%),
+  radial-gradient(ellipse at 50% 80%,#1b100c99 0 8%,transparent 55%);
+ filter:drop-shadow(0 24px 28px #10080466);
+ animation:sbs-scene-breathe 5.5s ease-in-out infinite;
+}
+.sbs-reading-scene:before{
+ content:"";position:absolute;z-index:-1;inset:7% 3% 8%;
+ border-radius:48% 48% 38% 38%;
+ background:
+  radial-gradient(ellipse at 50% 80%,#d3a66a55 0 24%,transparent 63%),
+  radial-gradient(ellipse at 50% 38%,#f3d9a833 0 34%,transparent 68%);
+ box-shadow:0 0 0 1px #e7c99125,0 0 80px #f1d58e1c;
+}
+.sbs-reading-scene:after{
+ content:"✦       ✧          ✦";position:absolute;inset:12% 0 auto;
+ color:#f6dfad;font:clamp(16px,3vw,26px) 'Baloo 2',sans-serif;
+ letter-spacing:clamp(20px,5vw,48px);text-align:center;
+ text-shadow:0 0 20px #f1d58e99;animation:sbs-firefly 4s ease-in-out infinite;
+}
+.sbs-reading-scene img{
+ position:relative;z-index:1;width:100%;height:100%;object-fit:contain;
+ filter:drop-shadow(0 10px 12px #160b0670) saturate(.92);
+}
+.sbs-loader-kicker{
+ display:flex;align-items:center;gap:14px;margin:0 0 10px;
+ color:#f0d9ae;font:800 12px 'Baloo 2',sans-serif;letter-spacing:.2em;
+}
+.sbs-loader-kicker:before,.sbs-loader-kicker:after{
+ content:"";display:block;width:clamp(24px,6vw,54px);height:1px;background:#d9b87999;
+}
+.sbs-opening-loader h1{
+ font:600 clamp(29px,5.6vw,52px)/1.04 'Fredoka','Baloo 2',sans-serif;
+ letter-spacing:.025em;text-shadow:0 3px 0 #1b100c66,0 0 28px #f1d58e35;
+}
+.sbs-opening-loader .sbs-loader-tagline{
+ max-width:340px;margin:12px 0 26px;color:#ead8bc;
+ font:600 clamp(13px,2vw,15px)/1.55 'Nunito',sans-serif;letter-spacing:.025em;
+}
+.sbs-loader-track{height:3px;width:min(250px,62vw);border-radius:99px;background:#f5efe42b}
+.sbs-loader-track span{width:34%;border-radius:99px}
+.sbs-loader-caption{font-size:10px;letter-spacing:.16em;color:#d3bd99}
+@keyframes sbs-scene-breathe{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-7px) scale(1.012)}}
+@keyframes sbs-firefly{0%,100%{opacity:.45;transform:translateY(3px)}50%{opacity:1;transform:translateY(-5px)}}
+@media(max-height:620px){
+ .sbs-opening-inner{min-height:0;padding:6px 0}
+ .sbs-reading-scene{width:min(340px,62vw);margin-bottom:0}
+ .sbs-loader-tagline{margin:6px 0 12px!important}
+}
+@media(max-width:560px){
+ .sbs-opening-loader{padding:14px 12px}
+ .sbs-opening-loader:after{inset:10px}
+ .sbs-opening-inner{min-height:min(650px,88svh);width:94vw}
+ .sbs-reading-scene{width:min(410px,91vw)}
+ .sbs-opening-loader h1{font-size:clamp(27px,8vw,38px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .sbs-reading-scene,.sbs-reading-scene:after{animation:none!important}
+}
