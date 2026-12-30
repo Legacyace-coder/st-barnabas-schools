@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
 <title id="title">The St. Barnabas school friends</title><desc id="desc">Barnaby the squirrel mascot, Ada, Chuka and Zara in brown, ivory and gold school-inspired outfits.</desc>
-<defs><linearGradient id="fur" x2="0" y2="1"><stop stop-color="#f7c46d"/><stop offset="1" stop-color="#b86b27"/></linearGradient><linearGradient id="cloth" x2="0" y2="1"><stop stop-color="#68442d"/><stop offset="1" stop-color="#382419"/></linearGradient></defs>
-<!-- Barnaby -->
+<defs><linearGradient id="backdrop" x2="0" y2="1"><stop stop-color="#f8e9c8"/><stop offset=".65" stop-color="#e9d4a9"/><stop offset="1" stop-color="#c6a878"/></linearGradient><filter id="softPaint" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="8" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="1.6" xChannelSelector="R" yChannelSelector="G"/></filter><linearGradient id="fur" x2="0" y2="1"><stop stop-color="#f7c46d"/><stop offset="1" stop-color="#b86b27"/></linearGradient><linearGradient id="cloth" x2="0" y2="1"><stop stop-color="#68442d"/><stop offset="1" stop-color="#382419"/></linearGradient></defs>
+<rect width="760" height="340" rx="24" fill="url(#backdrop)"/><path d="M0 270Q120 224 240 268T480 260T760 250V340H0Z" fill="#b6a16f" opacity=".35"/><path d="M0 295Q160 260 300 294T600 285T760 278V340H0Z" fill="#71815b" opacity=".23"/><g fill="#fff8e8" opacity=".38"><circle cx="80" cy="52" r="28"/><circle cx="105" cy="48" r="21"/><circle cx="650" cy="60" r="35"/><circle cx="680" cy="55" r="24"/></g><g fill="#fff4cf"><path d="m190 42 4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="m520 82 3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g><g filter="url(#softPaint)">\n<!-- Barnaby -->
 <g stroke="#4a2d1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
 <path d="M92 270C8 247 21 151 76 141c45-9 69 29 48 59-12 17-33 17-43 5 16 2 23-13 15-23-11-13-34-5-39 13-9 32 23 56 63 48" fill="url(#fur)"/>
 <ellipse cx="106" cy="232" rx="48" ry="61" fill="url(#fur)"/><ellipse cx="106" cy="244" rx="27" ry="36" fill="#fff0d4" stroke="none"/>
@@ -21,6 +21,6 @@
 <g stroke="#4a2d1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
 <path d="M599 102q-43-30-24-68 21-34 58-11 53-25 70 27 6 30-15 57l-18-17q-30 14-71 12z" fill="#251710"/><path d="M620 49q-35 25-37 78m94-78q31 39 17 100" fill="none" stroke="#251710" stroke-width="9"/><ellipse cx="644" cy="111" rx="44" ry="49" fill="#a96a43"/><circle cx="628" cy="119" r="6" fill="#fff"/><circle cx="660" cy="119" r="6" fill="#fff"/><circle cx="629" cy="120" r="3"/><circle cx="661" cy="120" r="3"/><path d="M633 141q11 12 23 0" fill="none"/><path d="M601 172h86l24 102H580z" fill="url(#cloth)"/><path d="M600 188h88m-92 73h95" stroke="#e6c477" stroke-width="6"/><path d="m636 170 15 0 8 20-16 12-16-12z" fill="#e6c477"/><path d="M613 274v42m47-42v42" stroke="#a96a43" stroke-width="17"/><path d="M597 316h33m21 0h34" stroke="#e6c477" stroke-width="9"/>
 </g>
-<!-- Books / sparkles -->
+</g>\n<!-- Books / sparkles -->
 <g fill="#e6c477"><path d="m346 53 5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="m541 42 4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="m730 154 4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
 </svg>
