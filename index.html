@@ -396,10 +396,25 @@ body{font-family:'Nunito',sans-serif}
  <div class="footer-links"><a href="about.html">About</a><a href="academics.html">Academics</a><a href="school-life.html">School life</a><a href="admissions.html">Admissions</a><a href="contact.html">Contact</a><a href="signin.html">Sign in</a><a href="portal.html">Portal</a></div>
 </div></footer>
 <script>
-const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+const nav=document.getElementById('nav');
+const menu=document.getElementById('menu');
+function closeMobileNav(){
+  nav.classList.remove('open');
+  menu.setAttribute('aria-expanded','false');
+  menu.setAttribute('aria-label','Open navigation');
+  menu.innerHTML='<span aria-hidden="true">☰</span>';
+  nav.querySelectorAll('.nav-dropdown[open]').forEach(item=>item.removeAttribute('open'));
+}
 addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>24),{passive:true});
-menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.innerHTML=open?'<span aria-hidden="true">✕</span>':'<span aria-hidden="true">☰</span>'});
-document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+menu.addEventListener('click',()=>{
+  const open=nav.classList.toggle('open');
+  menu.setAttribute('aria-expanded',String(open));
+  menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+  menu.innerHTML=open?'<span aria-hidden="true">✕</span>':'<span aria-hidden="true">☰</span>';
+});
+nav.querySelectorAll('.navlinks a').forEach(link=>link.addEventListener('click',closeMobileNav));
+document.addEventListener('click',event=>{if(!nav.contains(event.target)&&nav.classList.contains('open'))closeMobileNav()});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){closeMobileNav();menu.focus()}});
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!reduce&&'IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'))}
 </script>
