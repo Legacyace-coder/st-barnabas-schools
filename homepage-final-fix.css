@@ -1,0 +1,43 @@
+/* Final homepage-only responsive correction. Loaded after all legacy homepage rules. */
+html,body{inline-size:100%;max-inline-size:100%;overflow-x:clip}
+#home.hero{display:flex;inline-size:100%;max-inline-size:100%;min-inline-size:0;overflow:hidden}
+#home>.hero-grid{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)!important;align-items:center;min-inline-size:0}
+#home .hero-grid>*{min-inline-size:0;max-inline-size:100%}
+#home .hero-copy{min-inline-size:0;max-inline-size:100%}
+#home .hero-art{min-inline-size:0;max-inline-size:100%;overflow:hidden}
+#home .hero-frame{max-inline-size:100%;min-inline-size:0}
+#nav{min-inline-size:0;max-inline-size:100vw}
+#nav .mobile-signin{display:none}
+@media(max-width:900px){
+ #home.hero{min-height:0!important;height:auto!important;padding:100px 0 60px!important}
+ #home>.hero-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto!important;width:min(90%,680px)!important;max-width:100%!important;margin-inline:auto!important;gap:14px!important}
+ #home .hero-copy{grid-column:1!important;grid-row:1!important;width:100%!important;padding:18px 0 0!important}
+ #home .hero-art{grid-column:1!important;grid-row:2!important;width:100%!important;height:clamp(250px,58vw,410px)!important;min-height:0!important;margin:0!important}
+ #home .hero-frame{width:min(82%,560px)!important;height:92%!important;right:5%!important;top:2%!important}
+ #home .hero-stamp{left:0!important;bottom:5%!important;width:82px!important;height:82px!important}
+ #home .hero h1{max-width:100%!important;font-size:clamp(46px,9vw,72px)!important;line-height:1.02!important;overflow-wrap:anywhere}
+ #home .hero-lead{max-width:100%!important}
+ #nav{display:grid!important;grid-template-columns:minmax(0,1fr) 48px!important;grid-template-rows:70px!important;height:70px!important;min-height:70px!important;padding:0 5%!important;align-items:center!important;overflow:visible!important}
+ #nav>.identity{grid-column:1!important;grid-row:1!important;min-width:0!important}
+ #nav>.menu{display:grid!important;grid-column:2!important;grid-row:1!important;place-items:center!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;justify-self:end!important;z-index:80!important}
+ #nav>.nav-action{display:none!important}
+ #nav>.navlinks{display:none!important;position:absolute!important;top:100%!important;left:0!important;right:0!important;width:100%!important;max-width:100vw!important;max-height:calc(100dvh - 70px)!important;overflow-y:auto!important;overflow-x:hidden!important;flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:4px!important;padding:14px 5% 22px!important;margin:0!important;background:#fff9ee!important;border-top:1px solid #d8c49d!important;border-bottom:2px solid #d8c49d!important;box-sizing:border-box!important;z-index:70!important}
+ #nav.open>.navlinks{display:flex!important}
+ #nav .navlinks>a,#nav .navlinks>.nav-dropdown>summary{display:flex!important;width:100%!important;min-height:44px!important;align-items:center!important;box-sizing:border-box!important}
+ #nav .mobile-signin{display:flex!important;order:99!important;margin-top:9px!important;padding:12px 14px!important;background:#ead7ad!important;border:1px solid #c6a66a!important;border-radius:14px!important;color:#49311f!important;font-weight:900!important}
+ #nav .nav-dropdown{width:100%!important}
+ #nav .nav-dropdown .dropdown-menu{position:static!important;width:auto!important;min-width:0!important;margin:4px 0 6px 14px!important;box-shadow:none!important}
+}
+@media(max-width:420px){
+ #home>.hero-grid{width:90%!important;gap:8px!important}
+ #home .hero-copy{padding-top:10px!important}
+ #home .hero h1{font-size:clamp(43px,12vw,58px)!important}
+ #home .hero-art{height:clamp(235px,72vw,310px)!important}
+ #home .hero-stamp{width:70px!important;height:70px!important}
+}
+@media(min-width:901px) and (max-width:1100px){
+ #home>.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:2.5vw!important}
+ #home .hero-art{height:clamp(360px,48vw,500px)!important;min-height:0!important}
+ #home .hero h1{font-size:clamp(52px,6vw,76px)!important}
+}
+@media(prefers-reduced-motion:reduce){#home *{scroll-behavior:auto!important}}
