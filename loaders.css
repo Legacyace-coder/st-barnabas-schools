@@ -1,125 +1,22 @@
-/* ST BARNABAS LOADING EXPERIENCE */
-.sbs-opening-loader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 38%,#65472f 0%,#342216 48%,#1b110c 100%);color:#f5efe4;opacity:1;visibility:visible;transition:opacity .75s ease,visibility .75s ease}
+/* Clean, school-branded loading states — no character artwork. */
+.sbs-opening-loader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#503522 0%,#2a1b12 55%,#170f0a 100%);color:#f8f0e2;opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease}
 .sbs-opening-loader.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
-.sbs-loader-stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#f1d58e 1px,transparent 1.8px),radial-gradient(circle,#e5d4ad 1px,transparent 1.8px);background-size:137px 137px,211px 211px;background-position:17px 31px,79px 93px;opacity:.28;animation:sbs-stars 9s linear infinite}
-.sbs-opening-inner{position:relative;z-index:1;width:min(620px,88vw);text-align:center;display:flex;flex-direction:column;align-items:center}
-.sbs-reading-scene{width:min(440px,78vw);margin:-12px auto 3px;filter:drop-shadow(0 20px 22px #10090655);animation:sbs-barnaby-float 3.8s ease-in-out infinite}
-.sbs-reading-scene img{display:block;width:100%;height:auto}
-.sbs-loader-book{transform-origin:50% 78%;animation:sbs-book-turn 2.4s ease-in-out infinite}
-.sbs-loader-kicker{color:#e5d4ad;font:700 10px 'Baloo 2',sans-serif;letter-spacing:.3em;text-transform:uppercase;margin:0 0 8px}
-.sbs-opening-loader h1{margin:0;color:#fff6e6;font:600 clamp(27px,5vw,47px)/1.08 'Fredoka','Baloo 2',sans-serif;letter-spacing:.055em;text-shadow:0 2px 24px #f1d58e33}
-.sbs-opening-loader .sbs-loader-tagline{margin:12px 0 25px;color:#d7c4a5;font:600 13px 'Nunito',sans-serif;letter-spacing:.06em}
+.sbs-opening-inner{position:relative;width:min(520px,88vw);display:flex;flex-direction:column;align-items:center;text-align:center}
+.sbs-loader-monogram{width:76px;height:76px;display:grid;place-items:center;margin-bottom:25px;border:1px solid #d7bb7b;border-radius:50%;color:#f1d58e;font:700 24px Georgia,serif;letter-spacing:.08em;box-shadow:0 0 0 7px #d7bb7b12,0 0 36px #d7bb7b20;animation:sbs-seal 2.4s ease-in-out infinite}
+.sbs-loader-kicker{margin:0 0 9px;color:#d7bb7b;font:700 10px 'Nunito',sans-serif;letter-spacing:.28em;text-transform:uppercase}
+.sbs-opening-loader h1{margin:0;color:#fff8eb;font:700 clamp(24px,5vw,42px)/1.12 'Nunito',sans-serif;letter-spacing:.07em}
+.sbs-opening-loader .sbs-loader-tagline{margin:12px 0 26px;color:#d9c8aa;font:500 13px 'Nunito',sans-serif;letter-spacing:.04em}
 .sbs-loader-track{width:min(210px,55vw);height:2px;background:#f5efe42b;overflow:hidden}
-.sbs-loader-track span{display:block;width:38%;height:100%;background:#f1d58e;box-shadow:0 0 12px #f1d58e;animation:sbs-progress 1.55s ease-in-out infinite}
+.sbs-loader-track span{display:block;width:38%;height:100%;background:#e6c77e;box-shadow:0 0 12px #e6c77e;animation:sbs-progress 1.5s ease-in-out infinite}
 .sbs-loader-caption{margin-top:12px;color:#bda887;font:700 9px 'Nunito',sans-serif;letter-spacing:.2em;text-transform:uppercase}
-@keyframes sbs-stars{to{background-position:154px 168px,-132px 304px}}
-@keyframes sbs-barnaby-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
-@keyframes sbs-book-turn{0%,18%,100%{transform:rotateY(0)}48%,70%{transform:rotateY(-18deg)}}
-@keyframes sbs-progress{0%{transform:translateX(-110%)}100%{transform:translateX(290%)}}
-.sbs-image-loading{position:relative;background:linear-gradient(110deg,#3a291d 8%,#62472e 18%,#3a291d 33%);background-size:220% 100%;animation:sbs-sheen 1.25s linear infinite;overflow:hidden}
-.sbs-image-loading img{opacity:0;transition:opacity .35s ease}
-.sbs-image-loading.is-loaded{animation:none;background:transparent}
-.sbs-image-loading.is-loaded img{opacity:1}
-.sbs-image-loading.is-failed{animation:none;background:#342418}
-.sbs-image-loading.is-failed img{opacity:0}
-.sbs-image-loading .sbs-image-indicator{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;transition:opacity .25s ease}
+@keyframes sbs-progress{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}
+@keyframes sbs-seal{0%,100%{transform:translateY(0);box-shadow:0 0 0 7px #d7bb7b12,0 0 30px #d7bb7b18}50%{transform:translateY(-4px);box-shadow:0 0 0 10px #d7bb7b18,0 0 42px #d7bb7b2b}}
+.sbs-image-loading{position:relative;overflow:hidden}
+.sbs-image-indicator{position:absolute;inset:0;display:grid;place-items:center;background:#2a1b12aa;opacity:1;transition:opacity .3s ease;pointer-events:none}
 .sbs-image-loading.is-loaded .sbs-image-indicator,.sbs-image-loading.is-failed .sbs-image-indicator{opacity:0}
-.sbs-mini-book{width:34px;height:24px;position:relative;display:flex;gap:2px;align-items:stretch;filter:drop-shadow(0 3px 5px #160e08)}
-.sbs-mini-book:before,.sbs-mini-book:after{content:"";width:16px;border:1px solid #e5d4ad;background:#f2e3c6;border-radius:3px 1px 1px 3px;transform-origin:right center;animation:sbs-mini-page 1s ease-in-out infinite alternate}
-.sbs-mini-book:after{border-radius:1px 3px 3px 1px;transform-origin:left center;animation-delay:.25s}
-@keyframes sbs-mini-page{to{transform:skewY(-8deg) rotateY(-24deg)}}
-@keyframes sbs-sheen{to{background-position-x:-220%}}
-.sbs-inline-loading{display:inline-flex;align-items:center;gap:9px;color:#9a7b4b;font:700 12px 'Nunito',sans-serif}
-.sbs-inline-loading .sbs-mini-book{transform:scale(.72);transform-origin:left center}
-@media(max-width:560px){.sbs-reading-scene{width:min(360px,86vw)}.sbs-opening-loader .sbs-loader-tagline{font-size:12px}}
-@media(prefers-reduced-motion:reduce){.sbs-loader-stars,.sbs-reading-scene,.sbs-loader-book,.sbs-loader-track span,.sbs-image-loading,.sbs-mini-book:before,.sbs-mini-book:after{animation:none!important}.sbs-opening-loader{transition:none}.sbs-loader-track span{width:100%}}
-
-.sbs-loading-active{overflow:hidden}
-
-/* REWORKED OPENING: immersive illustrated storybook stage */
-.sbs-opening-loader{
- background:
-  radial-gradient(ellipse at 50% 38%,#8d6845 0%,#5a3c28 25%,#302016 62%,#1a100b 100%);
- padding:clamp(18px,4vh,42px) 16px;
-}
-.sbs-opening-loader:before{
- content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
- background:
-  radial-gradient(ellipse at 7% 70%,#b58b5840 0 12%,transparent 34%),
-  radial-gradient(ellipse at 93% 25%,#e3c18b24 0 10%,transparent 32%),
-  radial-gradient(circle at 50% 42%,transparent 0 25%,#160d0877 82%);
-}
-.sbs-opening-loader:after{
- content:"";position:absolute;inset:18px;border:1px solid #e5d4ad40;
- border-radius:clamp(18px,3vw,34px);pointer-events:none;
- box-shadow:inset 0 0 70px #160d0833;
-}
-.sbs-loader-stars{opacity:.42;background-size:93px 93px,173px 173px}
-.sbs-opening-inner{
- width:min(720px,92vw);min-height:min(680px,88svh);
- justify-content:center;padding:clamp(20px,4vh,42px) 0;
-}
-.sbs-reading-scene{
- position:relative;isolation:isolate;width:min(500px,84vw);
- aspect-ratio:560/430;display:grid;place-items:center;
- margin:0 auto clamp(8px,2vh,20px);padding:0;
- border-radius:48% 48% 34% 34%;
- background:
-  radial-gradient(ellipse at 50% 58%,#f5dfb56e 0 20%,transparent 62%),
-  radial-gradient(ellipse at 50% 80%,#1b100c99 0 8%,transparent 55%);
- filter:drop-shadow(0 24px 28px #10080466);
- animation:sbs-scene-breathe 5.5s ease-in-out infinite;
-}
-.sbs-reading-scene:before{
- content:"";position:absolute;z-index:-1;inset:7% 3% 8%;
- border-radius:48% 48% 38% 38%;
- background:
-  radial-gradient(ellipse at 50% 80%,#d3a66a55 0 24%,transparent 63%),
-  radial-gradient(ellipse at 50% 38%,#f3d9a833 0 34%,transparent 68%);
- box-shadow:0 0 0 1px #e7c99125,0 0 80px #f1d58e1c;
-}
-.sbs-reading-scene:after{
- content:"✦       ✧          ✦";position:absolute;inset:12% 0 auto;
- color:#f6dfad;font:clamp(16px,3vw,26px) 'Baloo 2',sans-serif;
- letter-spacing:clamp(20px,5vw,48px);text-align:center;
- text-shadow:0 0 20px #f1d58e99;animation:sbs-firefly 4s ease-in-out infinite;
-}
-.sbs-reading-scene img{
- position:relative;z-index:1;width:100%;height:100%;object-fit:contain;
- filter:drop-shadow(0 10px 12px #160b0670) saturate(.92);
-}
-.sbs-loader-kicker{
- display:flex;align-items:center;gap:14px;margin:0 0 10px;
- color:#f0d9ae;font:800 12px 'Baloo 2',sans-serif;letter-spacing:.2em;
-}
-.sbs-loader-kicker:before,.sbs-loader-kicker:after{
- content:"";display:block;width:clamp(24px,6vw,54px);height:1px;background:#d9b87999;
-}
-.sbs-opening-loader h1{
- font:600 clamp(29px,5.6vw,52px)/1.04 'Fredoka','Baloo 2',sans-serif;
- letter-spacing:.025em;text-shadow:0 3px 0 #1b100c66,0 0 28px #f1d58e35;
-}
-.sbs-opening-loader .sbs-loader-tagline{
- max-width:340px;margin:12px 0 26px;color:#ead8bc;
- font:600 clamp(13px,2vw,15px)/1.55 'Nunito',sans-serif;letter-spacing:.025em;
-}
-.sbs-loader-track{height:3px;width:min(250px,62vw);border-radius:99px;background:#f5efe42b}
-.sbs-loader-track span{width:34%;border-radius:99px}
-.sbs-loader-caption{font-size:10px;letter-spacing:.16em;color:#d3bd99}
-@keyframes sbs-scene-breathe{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-7px) scale(1.012)}}
-@keyframes sbs-firefly{0%,100%{opacity:.45;transform:translateY(3px)}50%{opacity:1;transform:translateY(-5px)}}
-@media(max-height:620px){
- .sbs-opening-inner{min-height:0;padding:6px 0}
- .sbs-reading-scene{width:min(340px,62vw);margin-bottom:0}
- .sbs-loader-tagline{margin:6px 0 12px!important}
-}
-@media(max-width:560px){
- .sbs-opening-loader{padding:14px 12px}
- .sbs-opening-loader:after{inset:10px}
- .sbs-opening-inner{min-height:min(650px,88svh);width:94vw}
- .sbs-reading-scene{width:min(410px,91vw)}
- .sbs-opening-loader h1{font-size:clamp(27px,8vw,38px)}
-}
-@media(prefers-reduced-motion:reduce){
- .sbs-reading-scene,.sbs-reading-scene:after{animation:none!important}
-}
+.sbs-mini-book{display:inline-block;width:18px;height:18px;border:2px solid #d7bb7b;border-right-color:transparent;border-radius:50%;animation:sbs-spin .8s linear infinite}
+.sbs-inline-loading{display:inline-flex;align-items:center;gap:9px;color:#d7bb7b;font:600 12px 'Nunito',sans-serif}
+.sbs-inline-loading .sbs-mini-book{width:14px;height:14px}
+@keyframes sbs-spin{to{transform:rotate(360deg)}}
+html.sbs-loading-active,html.sbs-loading-active body{overflow:hidden}
+@media(prefers-reduced-motion:reduce){.sbs-loader-monogram,.sbs-loader-track span,.sbs-mini-book{animation:none!important}.sbs-opening-loader{transition:none}.sbs-loader-track span{width:100%}}
