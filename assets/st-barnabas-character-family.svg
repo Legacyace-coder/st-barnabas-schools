@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">The St. Barnabas school friends</title><desc id="desc">Barnaby the squirrel mascot, Ada, Chuka and Zara in brown, ivory and gold school-inspired outfits.</desc>
+<defs><linearGradient id="fur" x2="0" y2="1"><stop stop-color="#f7c46d"/><stop offset="1" stop-color="#b86b27"/></linearGradient><linearGradient id="cloth" x2="0" y2="1"><stop stop-color="#68442d"/><stop offset="1" stop-color="#382419"/></linearGradient></defs>
+<!-- Barnaby -->
+<g stroke="#4a2d1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M92 270C8 247 21 151 76 141c45-9 69 29 48 59-12 17-33 17-43 5 16 2 23-13 15-23-11-13-34-5-39 13-9 32 23 56 63 48" fill="url(#fur)"/>
+<ellipse cx="106" cy="232" rx="48" ry="61" fill="url(#fur)"/><ellipse cx="106" cy="244" rx="27" ry="36" fill="#fff0d4" stroke="none"/>
+<circle cx="106" cy="153" r="51" fill="url(#fur)"/><path d="M68 120 58 80q31 4 47 34M144 119l24-34q13 33-5 53" fill="#d88a43"/>
+<ellipse cx="87" cy="154" rx="8" ry="12" fill="#fff"/><ellipse cx="125" cy="154" rx="8" ry="12" fill="#fff"/><circle cx="89" cy="156" r="4"/><circle cx="127" cy="156" r="4"/><ellipse cx="106" cy="174" rx="12" ry="8" fill="#4a2d1b"/><path d="M96 185q10 14 21 0" fill="none"/>
+<path d="M69 204q37 18 74 0l12 51q-47 20-98 0z" fill="url(#cloth)"/><path d="m103 208 10 0 8 35-13 10-13-10z" fill="#e6c477"/><circle cx="107" cy="220" r="7" fill="#e6c477"/>
+</g>
+<!-- Ada -->
+<g stroke="#4a2d1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M231 120q-35-47-9-65 35-8 46 38M297 94q26-52 57-30 13 28-18 59" fill="#332116"/><circle cx="265" cy="112" r="47" fill="#8c4d2c"/><path d="M223 113q4-55 46-53 43 2 44 57-23-23-44-23-24 0-46 19" fill="#2a1a13" stroke="none"/><circle cx="248" cy="119" r="6" fill="#fff"/><circle cx="282" cy="119" r="6" fill="#fff"/><circle cx="249" cy="120" r="3"/><circle cx="283" cy="120" r="3"/><path d="M255 140q10 12 21 0" fill="none"/><path d="M220 174q45 18 90 0l24 100H198z" fill="url(#cloth)"/><path d="m264 166 13 0 8 22-14 12-14-12z" fill="#e6c477"/><path d="M218 195h92" stroke="#e6c477" stroke-width="7"/><path d="M245 274v42m41-42v42" stroke="#8c4d2c" stroke-width="17"/><path d="M229 316h29m17 0h29" stroke="#e6c477" stroke-width="9"/><path d="M245 173q-25 12-34 35m71-35q27 12 35 35" fill="none"/>
+</g>
+<!-- Chuka -->
+<g stroke="#4a2d1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M405 89q-5-47 44-50 49 2 52 50l-12 20h-76z" fill="#21150f"/><ellipse cx="451" cy="111" rx="47" ry="49" fill="#9a5a35"/><path d="M417 111q0-28 33-31 35 2 42 31" fill="#21150f" stroke="none"/><circle cx="435" cy="119" r="6" fill="#fff"/><circle cx="468" cy="119" r="6" fill="#fff"/><circle cx="436" cy="120" r="3"/><circle cx="469" cy="120" r="3"/><path d="M440 142q12 12 24 0" fill="none"/><path d="M406 172h90l18 95H389z" fill="#f5efe4"/><path d="m442 174 17 0 9 47-18 13-17-13z" fill="#563925"/><path d="M449 231h13l8 37h-29z" fill="#e6c477"/><path d="M394 189q-24 14-28 65m128-65q25 13 30 65" fill="none"/><path d="M411 267v48m66-48v48" stroke="#563925" stroke-width="19"/><path d="M396 316h34m36 0h35" stroke="#e6c477" stroke-width="9"/><path d="M388 179q-31 8-36 58" fill="none" stroke="#563925" stroke-width="10"/>
+</g>
+<!-- Zara -->
+<g stroke="#4a2d1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M599 102q-43-30-24-68 21-34 58-11 53-25 70 27 6 30-15 57l-18-17q-30 14-71 12z" fill="#251710"/><path d="M620 49q-35 25-37 78m94-78q31 39 17 100" fill="none" stroke="#251710" stroke-width="9"/><ellipse cx="644" cy="111" rx="44" ry="49" fill="#a96a43"/><circle cx="628" cy="119" r="6" fill="#fff"/><circle cx="660" cy="119" r="6" fill="#fff"/><circle cx="629" cy="120" r="3"/><circle cx="661" cy="120" r="3"/><path d="M633 141q11 12 23 0" fill="none"/><path d="M601 172h86l24 102H580z" fill="url(#cloth)"/><path d="M600 188h88m-92 73h95" stroke="#e6c477" stroke-width="6"/><path d="m636 170 15 0 8 20-16 12-16-12z" fill="#e6c477"/><path d="M613 274v42m47-42v42" stroke="#a96a43" stroke-width="17"/><path d="M597 316h33m21 0h34" stroke="#e6c477" stroke-width="9"/>
+</g>
+<!-- Books / sparkles -->
+<g fill="#e6c477"><path d="m346 53 5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="m541 42 4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="m730 154 4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+</svg>
