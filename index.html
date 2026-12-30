@@ -209,6 +209,75 @@ body{font-family:'Nunito',sans-serif}
 .nav .navlinks .dropdown-menu a{display:flex;align-items:center;gap:9px;color:#563b26!important;font:800 14px var(--play);padding:10px 12px;border-radius:12px!important}
 .nav .navlinks .dropdown-menu a:hover{background:#f0e3c9!important;color:#714b25!important}
 .nav .navlinks .nav-icon{width:16px;height:16px;flex:0 0 16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+
+/* SUBTLE STORYBOOK MOTION — HOMEPAGE PILOT */
+.hero{isolation:isolate}
+.hero:before{
+ content:"";position:absolute;z-index:0;inset:-18%;
+ pointer-events:none;opacity:.5;
+ background:
+  radial-gradient(ellipse at 72% 30%,#f1d58e16 0,transparent 27%),
+  radial-gradient(ellipse at 18% 78%,#b98a5630 0,transparent 25%);
+ animation:storybookLight 24s ease-in-out infinite alternate;
+}
+.hero-grid{z-index:2}
+.hero-frame{box-shadow:0 24px 70px #09060438}
+.hero-frame>.media-photo{animation:storybookImage 28s ease-in-out infinite alternate;transform-origin:center}
+.hero-frame:after{
+ content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+ background:linear-gradient(115deg,transparent 24%,#f6dfaa0b 48%,transparent 72%);
+ background-size:220% 100%;animation:storybookSheen 18s ease-in-out infinite;
+}
+.hero-frame .arch,.hero-frame .doodle,.hero-frame .frame-label{z-index:3}
+.hero-frame .doodle{opacity:.72;filter:saturate(.55);animation-duration:11s}
+.hero-stamp{animation:stampBreath 9s ease-in-out infinite}
+.orbit-line{opacity:.5;animation:orbitBreath 16s ease-in-out infinite alternate}
+.intro,.film,.chapters,.story,.life,.admissions{isolation:isolate}
+.intro:before,.chapters:before,.life:before{
+ content:"";position:absolute;pointer-events:none;z-index:0;
+ width:clamp(170px,25vw,330px);height:clamp(170px,25vw,330px);
+ border:1px solid #b9955d20;border-radius:50%;
+ box-shadow:0 0 0 18px #b9955d08,0 0 0 38px #b9955d05;
+}
+.intro:before{right:-120px;top:18%}
+.chapters:before{left:-170px;top:12%}
+.life:before{right:-160px;bottom:4%}
+.intro>.wrap,.chapters>.wrap,.life>.wrap{position:relative;z-index:1}
+.chapter-media,.film-window,.story-art,.life-large,.life-tile{isolation:isolate}
+.chapter-media>.media-photo,.film-window>.media-photo,.story-art>.media-photo,.life-large>.media-photo,.life-tile>.media-photo{
+ transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter 1.2s ease;
+}
+.chapter-link:hover .chapter-media>.media-photo,.chapter-link:focus-within .chapter-media>.media-photo,
+.film-window:hover>.media-photo,.story-art:hover>.media-photo,.life-large:hover>.media-photo,.life-tile:hover>.media-photo{
+ transform:scale(1.035);filter:saturate(1.04) brightness(1.025);
+}
+.chapter-media:after,.film-window:after,.story-art:after{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+ background:linear-gradient(125deg,transparent 35%,#fff3d20c 52%,transparent 68%);
+ background-size:230% 100%;animation:storybookSheen 22s ease-in-out infinite;
+}
+.chapter-media .mini-arch,.chapter-media>span:not(.image-note){z-index:3}
+.story-art .arch{z-index:3}
+.film-window>div,.film-window>.film-meta{z-index:3}
+.life-large>small,.life-large>h3,.life-tile>span,.life-tile>b{position:relative;z-index:3}
+@keyframes storybookLight{0%{transform:translate3d(-1.5%,1%,0) scale(1)}100%{transform:translate3d(1.5%,-1%,0) scale(1.04)}}
+@keyframes storybookImage{0%{transform:scale(1.015)}100%{transform:scale(1.055)}}
+@keyframes storybookSheen{0%,30%{background-position:150% 0}70%,100%{background-position:-50% 0}}
+@keyframes stampBreath{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes orbitBreath{0%{transform:rotate(-48deg) scale(.98);opacity:.32}100%{transform:rotate(-45deg) scale(1.02);opacity:.58}}
+@media(max-width:650px){
+ .hero:before{opacity:.32}
+ .hero-frame>.media-photo{animation-duration:34s}
+ .hero-frame:after,.chapter-media:after,.film-window:after,.story-art:after{animation:none}
+ .intro:before,.chapters:before,.life:before{opacity:.55}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero:before,.hero-frame>.media-photo,.hero-frame:after,.hero-stamp,.orbit-line,
+ .chapter-media:after,.film-window:after,.story-art:after{animation:none!important}
+ .chapter-media>.media-photo,.film-window>.media-photo,.story-art>.media-photo,.life-large>.media-photo,.life-tile>.media-photo{transition:none!important}
+}
+
 </style>
 </head>
 <body>
