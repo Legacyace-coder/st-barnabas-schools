@@ -1,0 +1,16 @@
+/* Original storybook treatment for Tabler's MIT-licensed icon set */
+@import url('https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.34.0/dist/tabler-icons.min.css');
+:root{--storybook-ink:#49301f;--storybook-gold:#d8b875;--storybook-cream:#fff2d8}
+.ti{display:inline-flex;align-items:center;justify-content:center;line-height:1;vertical-align:middle}
+.storybook-icon{display:inline-grid;place-items:center;width:2.35em;height:2.35em;flex:0 0 auto;border:1.5px solid #d8b875;border-radius:48% 42% 46% 40%;background:linear-gradient(145deg,#fff5df,#e8d3aa);color:#704a2b;box-shadow:2px 3px 0 #8b673d44;transform:rotate(-5deg)}
+.storybook-icon .ti{font-size:1.25em}
+.storybook-float{position:absolute;z-index:3;pointer-events:none;color:#f0d18a;opacity:.72;filter:drop-shadow(0 2px 4px #21150f55);animation:storybook-drift 8s ease-in-out infinite}
+.storybook-float .ti{font-size:clamp(18px,2.4vw,30px)}
+.storybook-float:nth-of-type(even){animation-delay:-3.2s}
+@keyframes storybook-drift{0%,100%{transform:translate3d(0,0,0) rotate(-8deg)}50%{transform:translate3d(0,-9px,0) rotate(7deg)}}
+.tile .icon .ti,.portal-card .icon .ti{font-size:1em;color:#69472a}
+.tile .icon .ti{filter:drop-shadow(0 2px 1px #fff8)}
+.storybook-float--one{top:14%;right:7%}
+.storybook-float--two{bottom:15%;left:6%}
+@media(max-width:680px){.storybook-float .ti{font-size:19px}.storybook-float--one{right:5%;top:10%}.storybook-float--two{left:4%;bottom:10%}}
+@media(prefers-reduced-motion:reduce){.storybook-float{animation:none}}
