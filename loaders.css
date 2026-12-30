@@ -33,3 +33,5 @@
 .sbs-inline-loading .sbs-mini-book{transform:scale(.72);transform-origin:left center}
 @media(max-width:560px){.sbs-reading-scene{width:min(360px,86vw)}.sbs-opening-loader .sbs-loader-tagline{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.sbs-loader-stars,.sbs-reading-scene,.sbs-loader-book,.sbs-loader-track span,.sbs-image-loading,.sbs-mini-book:before,.sbs-mini-book:after{animation:none!important}.sbs-opening-loader{transition:none}.sbs-loader-track span{width:100%}}
+
+.sbs-loading-active{overflow:hidden}
