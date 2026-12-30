@@ -292,3 +292,13 @@ if(!reduce&&'IntersectionObserver'in window){const observer=new IntersectionObse
 </script>
 </body>
 </html>
+
+/* NAV STABILITY PATCH: anchor homepage sign-in and hamburger controls */
+.nav{display:grid!important;grid-template-columns:minmax(165px,auto) minmax(0,1fr) auto;align-items:center;column-gap:clamp(10px,1.5vw,22px);row-gap:0;flex-wrap:nowrap!important}
+.nav>.identity{grid-column:1;grid-row:1;min-width:0}
+.nav>.navlinks{grid-column:2;grid-row:1;min-width:0;width:100%;justify-content:center;flex-wrap:nowrap!important;align-self:center}
+.nav>.nav-action{grid-column:3;grid-row:1;justify-self:end;flex-shrink:0;white-space:nowrap}
+.nav>.menu{grid-column:3;grid-row:1;justify-self:end;flex-shrink:0;z-index:42}
+.nav .nav-dropdown>summary,.nav .nav-dropdown[open]>summary{transform:none!important}
+@media(max-width:850px){.nav{grid-template-columns:minmax(145px,auto) minmax(0,1fr) auto;column-gap:8px}.nav>.navlinks{justify-content:flex-end}.nav .navlinks>a,.nav .nav-dropdown>summary{font-size:11px;padding:8px 6px}}
+@media(max-width:650px){.nav{display:grid!important;grid-template-columns:minmax(0,1fr) 48px;grid-template-rows:46px;height:70px;align-items:center;gap:0;padding:0 6%;position:fixed}.nav>.identity{grid-column:1;grid-row:1;justify-self:start}.nav>.menu{display:block!important;grid-column:2;grid-row:1;justify-self:end;align-self:center;position:relative;margin:0;transform:none!important}.nav>.nav-action{display:none!important}.nav>.navlinks{display:none;position:absolute;top:100%;left:0;right:0;grid-column:1 / -1;grid-row:2;width:100%;min-width:0;max-height:calc(100vh - 70px);overflow-y:auto;overscroll-behavior:contain;flex-direction:column;flex-wrap:nowrap!important;align-items:stretch;justify-content:flex-start;z-index:40;box-sizing:border-box}.nav.open>.navlinks{display:flex}.nav .nav-dropdown{width:100%;flex:0 0 auto}.nav .navlinks>a,.nav .nav-dropdown>summary{width:100%;box-sizing:border-box;justify-content:flex-start}.nav .nav-dropdown[open]>.dropdown-menu{position:static;width:auto;min-width:0;margin:0 0 5px 14px;box-sizing:border-box}}
