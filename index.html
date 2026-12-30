@@ -30,7 +30,7 @@
 :root{--ink:#24170f;--cream:#fff8e9;--honey:#f0d18a;--terracotta:#b8754b}
 .hero-frame{isolation:isolate}
 .hero-frame .arch{z-index:1;opacity:.72;transform:translateY(-8%)}
-50%{transform:translateY(-10px) rotate(1deg)}}
+
 .doodle{position:absolute;z-index:4;color:var(--honey);font-size:clamp(22px,3vw,38px);font-weight:700;text-shadow:0 0 20px #f1d58e55;animation:doodleDrift 7s ease-in-out infinite}
 .doodle.d1{left:9%;top:20%;transform:rotate(-13deg)}.doodle.d1:after{content:"📐"}.doodle.d2{right:8%;top:27%;animation-delay:-2s}.doodle.d2:after{content:"📚"}.doodle.d3{right:13%;bottom:21%;font-size:24px;animation-delay:-4s}.doodle.d3:after{content:"✏️"}
 @keyframes doodleDrift{0%,100%{translate:0 0;rotate:-4deg}50%{translate:0 -12px;rotate:7deg}}
@@ -317,7 +317,7 @@ body{font-family:'Nunito',sans-serif}
 }
 @media screen and (max-width:420px){.nav{padding-inline:4%!important}.hero-grid{width:90%!important}.hero h1{font-size:clamp(46px,13.5vw,64px)!important}}
 </style>
-<link rel="stylesheet" href="storybook.css"><link rel="stylesheet" href="loaders.css">
+<link rel="stylesheet" href="home-viewport-fix.css"><link rel="stylesheet" href="storybook.css"><link rel="stylesheet" href="loaders.css">
 </head>
 <body>
 <div class="sbs-opening-loader" id="sbsOpeningLoader" role="status" aria-live="polite" aria-label="Loading St Barnabas Schools"><div class="sbs-loader-stars" aria-hidden="true"></div><div class="sbs-opening-inner"><p class="sbs-loader-kicker">A new chapter begins</p><div class="sbs-reading-scene" aria-hidden="true"><img src="assets/barnaby-reading.svg" alt=""></div><h1>ST. BARNABAS SCHOOLS</h1><p class="sbs-loader-tagline">Every great journey begins with a story…</p><div class="sbs-loader-track" aria-hidden="true"><span></span></div><p class="sbs-loader-caption">Opening the book of possibilities</p></div></div>
