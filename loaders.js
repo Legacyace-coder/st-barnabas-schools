@@ -15,8 +15,8 @@
       indicator.innerHTML='<span class="sbs-mini-book"></span>';
       holder.appendChild(indicator);
     }
-    function done(){holder.classList.remove('sbs-image-loading');holder.classList.add('is-loaded');}
-    function failed(){holder.classList.remove('sbs-image-loading');holder.classList.add('is-failed');}
+    function done(){holder.classList.add('is-loaded');}
+    function failed(){holder.classList.add('is-failed');}
     if(img.complete){if(img.naturalWidth)done();else failed();}
     else{img.addEventListener('load',done,{once:true});img.addEventListener('error',failed,{once:true});}
   }
