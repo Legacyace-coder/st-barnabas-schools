@@ -21,7 +21,7 @@ button,a,input,select,textarea{max-width:100%}
  .site-nav{padding-inline:max(4%,calc((100% - 1320px)/2))}
  .page-hero{padding-block:clamp(76px,8vw,112px)}
 }
-@media(min-width:681px) and (max-width:1024px){
+@media(min-width:681px) and (max-width:1100px){
  :root{--sbs-page-gutter:clamp(24px,4vw,42px)}
  .site-nav{display:grid;grid-template-columns:minmax(0,1fr) 48px;grid-template-rows:auto auto;gap:8px 12px;padding:12px var(--sbs-page-gutter);min-height:76px}
  .site-nav>.brand{grid-column:1;grid-row:1}
@@ -112,4 +112,12 @@ button,a,input,select,textarea{max-width:100%}
 }
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
+/* Desktop hero sizing: prevent vertical padding plus artwork from pushing the first screen out of view. */
+@media(min-width:1101px){
+ .hero{min-height:100svh;padding:clamp(92px,12vh,128px) 0 clamp(48px,7vh,72px)}
+ .hero-art{height:min(54vh,560px);min-height:360px}
+ .hero-grid{align-items:center}
+ .hero-frame{max-height:100%;min-height:0}
 }
